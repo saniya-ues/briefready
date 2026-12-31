@@ -1,0 +1,17 @@
+:root{--bg:#FAF8F4;--panel:#EDE6D8;--ink:#26241F;--head:#5C4033;--moss:#5F6F45;--terra:#9C4A2E;--taupe:#8C7B6B;--field:#fff;--on:#FAF8F4}
+:root[data-theme=dark]{--bg:#26241F;--panel:#34302A;--ink:#EDE6D8;--head:#D9C3AE;--moss:#A9BC87;--terra:#E39474;--taupe:#A8988A;--field:#1F1D19;--on:#26241F}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 'Source Sans 3',system-ui,sans-serif}
+header,main{max-width:1060px;margin:auto;padding:14px 18px}header,nav,.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}header{justify-content:space-between}
+a{color:var(--head)}.logo{font:700 22px 'Bricolage Grotesque',sans-serif;text-decoration:none}
+h1,h2{font-family:'Bricolage Grotesque',system-ui,sans-serif;color:var(--head);line-height:1.15}h1{font-size:clamp(28px,5vw,44px);max-width:19ch}h2{font-size:22px;margin:0 0 8px}
+section{margin:0 0 28px;min-width:0}label{font-weight:600}
+textarea,input,.paper{width:100%;background:var(--field);color:var(--ink);border:1px solid var(--taupe);border-radius:6px;padding:12px;font:inherit}input{flex:1;width:auto}
+button{font:600 16px 'Source Sans 3',sans-serif;background:var(--panel);color:var(--ink);border:1px solid var(--taupe);border-radius:6px;padding:8px 14px;cursor:pointer}
+button.main{background:var(--moss);border-color:var(--moss);color:var(--on)}button:disabled{opacity:.5;cursor:default}:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+.row{margin:10px 0}.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:24px}
+.paper{white-space:pre-wrap;overflow-wrap:anywhere;position:sticky;top:10px}mark{background:#e9c9a8;color:#26241F}
+ul#points{list-style:none;padding:0}#points li{border-left:5px solid var(--taupe);background:var(--panel);padding:10px 12px;margin-bottom:8px;overflow-wrap:anywhere}
+#points li.confirmed{border-color:var(--moss)}#points li.missing{border-color:var(--terra)}#points li.added{border-style:dashed}
+.quote{background:none;border:0;padding:0;text-decoration:underline;font-weight:400;text-align:left}small{display:block}
+@media(max-width:800px){.paper{position:static}}
+@media print{header,main>*:not(#result),#result>*:not(:last-child),.row,p{display:none!important}}

@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BriefReady: turn a client message into a clear brief</title>
+<meta name="description" content="Paste a project request and see what is confirmed, unclear and missing.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%235F6F45'/><path d='M8 17l5 5 11-12' stroke='%23FAF8F4' stroke-width='4' fill='none'/></svg>">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <a class="logo" href="/">BriefReady</a>
+  <nav><a href="#help">How it works</a><a href="#privacy">Privacy</a><button id="theme" type="button">Dark mode</button></nav>
+</header>
+<main>
+  <h1>Find what your client didn’t say, before you start building.</h1>
+  <section aria-labelledby="l1">
+    <label id="l1" for="input">Paste the client’s message</label>
+    <textarea id="input" rows="6" maxlength="6000" placeholder="Example: Need a modern website for my bakery ASAP. It should show our menu."></textarea>
+    <div class="row"><span id="count">0 / 6000</span><span>Try a sample:</span><span id="samples" class="row"></span></div>
+    <div class="row"><button id="go" class="main" type="button">Review request</button><button id="undo" type="button" disabled>Undo</button><button id="clear" type="button">Clear my data</button></div>
+    <p id="msg" role="status"></p>
+  </section>
+  <div id="result" hidden>
+    <div class="cols">
+      <section><h2>Original request</h2><div id="source" class="paper"></div></section>
+      <section><h2>Review</h2><p id="tally"></p><ul id="points"></ul>
+        <div class="row"><input id="new" aria-label="Your own note" placeholder="Add your own note" maxlength="200"><button id="add" type="button">Add note</button></div></section>
+    </div>
+    <section><h2>Questions for the client</h2><ol id="questions"></ol><button id="copyq" type="button">Copy questions</button></section>
+    <section><h2>Got a reply?</h2><textarea id="reply" rows="3" aria-label="Client’s reply" placeholder="Paste the client’s answer here"></textarea>
+      <button id="merge" type="button">Update from reply</button><ul id="changes"></ul></section>
+    <section><h2>Brief and checklist</h2><p>Edit freely. Lines you type are labelled as yours when you copy or download.</p>
+      <textarea id="brief" rows="18" aria-label="Editable brief"></textarea>
+      <div class="row"><button id="copyb" class="main" type="button">Copy brief</button><button id="down" type="button">Download brief</button><button id="print" type="button">Print or save PDF</button><button id="reset" type="button">Discard my brief edits</button></div></section>
+  </div>
+  <section id="help"><h2>How it works</h2>
+    <p><b>Confirmed</b> means the client’s exact words were found in their message. <b>Unclear</b> means the wording is vague or could not be matched. <b>Missing</b> means they did not say. Press a quote to see it in the original. Review every point yourself: a real quote can still be read wrongly.</p></section>
+  <section id="privacy"><h2>Privacy</h2>
+    <p>Your draft is saved only in this browser. When you press Review, emails and phone numbers are hidden and the text is sent to Google’s Gemini API. On the free tier Google may use it to improve its products, so do not paste passwords or secrets. “Clear my data” removes the saved draft.</p></section>
+</main>
+<noscript>BriefReady needs JavaScript.</noscript>
+<script type="module" src="app.js"></script>
+</body>
+</html>
