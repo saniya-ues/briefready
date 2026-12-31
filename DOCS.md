@@ -44,7 +44,7 @@ The API key stays on the server. User text is inserted as plain text, never as H
 - The live Gemini path and the deployed site: see "Checks after deployment".
 
 ## Checks after deployment
-Done by Saniya on the live site, on a laptop, on 31 December 2026. All passed.
+Done by Saniya on the live site, on a laptop and a phone, on 31 December 2026. All passed.
 
 - Bakery sample reviewed with the Gemini step: 4 confirmed, 2 unclear, 5 missing.
 - Clicking a quote highlighted it in the original request.
@@ -52,6 +52,7 @@ Done by Saniya on the live site, on a laptop, on 31 December 2026. All passed.
 - A line typed into the brief was labelled as added by me.
 - An empty request showed a message asking for text.
 - Dark mode and Download brief worked.
+- The live link worked on a phone.
 
 ## Not done and known limits
 - The planned 20-request accuracy set and the five-person user study were not carried out, so no accuracy figure is claimed.
