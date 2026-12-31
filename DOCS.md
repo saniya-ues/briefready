@@ -1,6 +1,10 @@
 # BriefReady: final product document
 Team saniyaues23 (solo): Saniya, B.Tech AIML II Year, Trinity College of Engineering & Technology.
 
+Live site: https://briefready-lac-delta.vercel.app
+
+Repository: https://github.com/saniya-ues/briefready
+
 ## The problem
 Freelancers and small teams get short, incomplete requests. Guessing the gaps leads to rework. BriefReady shows what the client said, what is vague and what is absent, before work starts.
 
@@ -40,7 +44,14 @@ The API key stays on the server. User text is inserted as plain text, never as H
 - The live Gemini path and the deployed site: see "Checks after deployment".
 
 ## Checks after deployment
-To be filled in by Saniya after testing the live link.
+Done by Saniya on the live site, on a laptop, on 31 December 2026. All passed.
+
+- Bakery sample reviewed with the Gemini step: 4 confirmed, 2 unclear, 5 missing.
+- Clicking a quote highlighted it in the original request.
+- A pasted reply with a date updated the deadline, and Undo reversed it.
+- A line typed into the brief was labelled as added by me.
+- An empty request showed a message asking for text.
+- Dark mode and Download brief worked.
 
 ## Not done and known limits
 - The planned 20-request accuracy set and the five-person user study were not carried out, so no accuracy figure is claimed.

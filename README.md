@@ -1,4 +1,8 @@
 # BriefReady
+Live site: https://briefready-lac-delta.vercel.app
+
+Repository: https://github.com/saniya-ues/briefready
+
 Paste a client's project request. See what is Confirmed, Unclear and Missing, copy the questions, and edit the brief.
 
 Team saniyaues23 (solo): Saniya, B.Tech AIML II Year, Trinity College of Engineering & Technology.
